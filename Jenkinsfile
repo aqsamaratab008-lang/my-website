@@ -9,7 +9,7 @@ pipeline {
     stage('SonarQube Analysis') {
       steps {
         withSonarQubeEnv('Sonar-Server') {
-          sh 'sonar-scanner'
+          sh "sonar-scanner -Dsonar.projectKey=my-website -Dsonar.projectName=my-website -Dsonar.sources=."
         }
       }
     }
