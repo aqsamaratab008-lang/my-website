@@ -8,7 +8,7 @@ pipeline {
     }
     stage('SonarQube Analysis') {
       steps {
-        withSonarQubeEnv('sonar-server') {
+        withSonarQubeEnv('Sonar-Server') {
           sh 'sonar-scanner'
         }
       }
